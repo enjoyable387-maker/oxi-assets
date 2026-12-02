@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224501010377",
+      "title": "인테리어 홈페이지 제작 의뢰 전, 서비스 메뉴부터 정리하는 법",
+      "summary": "인테리어 홈페이지를 맡기려는데 메뉴부터 막힌다면 디자인 시안을 보기 전에 현재 받는 일을 적어보세요. 메뉴 이름은 사업의 실제 범위를 방문자에게 알리는 문장입니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501010377",
+      "publishedAt": "2026-12-02T13:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501010377.svg?v=575d521134cf",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224488436462",
       "title": "홈페이지 제작 성과 보고, 노출·클릭·문의·계약을 나눠 적기",
       "summary": "마케터가 홈페이지 제작 뒤 '검색에 보인다'고 보고해도 그 말만으로 방문이나 계약이 늘었다고 할 수 없습니다. 검색 노출, 클릭, 문의, 계약은 출처와 확인 방법이 다른 단계입니다. 보고서에는 각 단계의 측정 도구, 기간, 기준값, 확인 담당을 따로 적으세요. 데이터가 없는…",
@@ -1013,7 +1024,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-01T09:58:24.234533+00:00",
+  "lastSuccess": "2026-12-02T07:50:43.139967+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
