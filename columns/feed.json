@@ -1,6 +1,50 @@
 {
   "posts": [
     {
+      "id": "224501019867",
+      "title": "인테리어 홈페이지 제작 브리프, 고객 질문을 화면 구조로 바꾸기",
+      "summary": "마케터가 제작사에 “신뢰감 있는 홈페이지”를 요청하면 필요한 정보가 빠질 수 있습니다. 고객이 실제로 어떤 질문을 하는지 적으면 화면의 우선순위를 정하기 쉬워집니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501019867",
+      "publishedAt": "2026-12-03T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501019867.svg?v=ed5838966c2b",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224501019212",
+      "title": "인테리어 홈페이지 포트폴리오 제작, 사진 선별은 누가 맡을까",
+      "summary": "포트폴리오 제작을 맡길 때 사진 파일만 보내면 제작사가 알아서 대표 컷을 고를 것이라고 기대할 수 있습니다. 그러나 어떤 장면이 실제 시공 범위를 보여주는지는 업체가 가장 잘 압니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501019212",
+      "publishedAt": "2026-12-03T13:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501019212.svg?v=3a3618f904ed",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224501017465",
+      "title": "아임웹 인테리어 홈페이지 메뉴, 시공 사례를 나누는 기준",
+      "summary": "아임웹으로 직접 홈페이지를 만들 때 포트폴리오를 주거·상업으로 나눌지, 공간별로 나눌지 고민하게 됩니다. 분류 기준은 보기 좋은 이름보다 실제 사례 수와 방문자의 질문에 맞아야 합니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501017465",
+      "publishedAt": "2026-12-03T09:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501017465.svg?v=afb6e3e8cebd",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224501014492",
+      "title": "인테리어 홈페이지 제작 연결, 광고 문구와 실제 서비스를 맞추는 순서",
+      "summary": "마케터가 홈페이지 제작을 연결할 때 광고에 쓰는 표현을 그대로 새 사이트에 넣기 쉽습니다. 하지만 광고 문구가 현재 제공하는 서비스와 다르면 제작사가 정확한 화면을 만들 수 없습니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501014492",
+      "publishedAt": "2026-12-02T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501014492.svg?v=a60126719604",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224501010377",
       "title": "인테리어 홈페이지 제작 의뢰 전, 서비스 메뉴부터 정리하는 법",
       "summary": "인테리어 홈페이지를 맡기려는데 메뉴부터 막힌다면 디자인 시안을 보기 전에 현재 받는 일을 적어보세요. 메뉴 이름은 사업의 실제 범위를 방문자에게 알리는 문장입니다.",
@@ -1024,7 +1068,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-02T07:50:43.139967+00:00",
+  "lastSuccess": "2026-12-03T09:29:39.410148+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
