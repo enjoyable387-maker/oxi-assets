@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224501020987",
+      "title": "홈페이지 제작 업체 견적, 문의 기능 테스트까지 포함됐는지 확인",
+      "summary": "홈페이지 제작 견적에 “문의 폼 포함”이라고 적혀 있어도 입력 항목 구성, 알림 연결, 실제 테스트의 담당이 모두 같은 뜻은 아닙니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501020987",
+      "publishedAt": "2026-12-04T13:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501020987.svg?v=56e8eb0955b4",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224501020458",
+      "title": "인테리어 홈페이지 제작, 모바일 상담 버튼을 직접 점검하는 법",
+      "summary": "홈페이지의 상담 버튼은 화면에서 잘 보이는 것과 실제 문의가 전달되는 것이 다릅니다. 직접 만든 사이트라면 휴대폰에서 방문자처럼 눌러 끝까지 확인해 보세요.",
+      "url": "https://blog.naver.com/oxi_studio/224501020458",
+      "publishedAt": "2026-12-04T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501020458.svg?v=62604076779d",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224501019867",
       "title": "인테리어 홈페이지 제작 브리프, 고객 질문을 화면 구조로 바꾸기",
       "summary": "마케터가 제작사에 “신뢰감 있는 홈페이지”를 요청하면 필요한 정보가 빠질 수 있습니다. 고객이 실제로 어떤 질문을 하는지 적으면 화면의 우선순위를 정하기 쉬워집니다.",
@@ -1068,7 +1090,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-03T09:29:39.410148+00:00",
+  "lastSuccess": "2026-12-04T06:59:56.827428+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
