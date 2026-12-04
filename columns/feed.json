@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224501024592",
+      "title": "랜딩페이지 제작, 광고 문구와 첫 화면을 이어주는 방법",
+      "summary": "광고에서 “상가 인테리어 사례”를 말했는데 도착한 페이지가 회사 소개만 보여주면 방문자는 찾던 정보를 다시 찾아야 합니다. 제작사에 연결할 때 광고의 약속과 도착 화면을 함께 전달하세요.",
+      "url": "https://blog.naver.com/oxi_studio/224501024592",
+      "publishedAt": "2026-12-04T18:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501024592.svg?v=067d4fb3ca2b",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224501020987",
       "title": "홈페이지 제작 업체 견적, 문의 기능 테스트까지 포함됐는지 확인",
       "summary": "홈페이지 제작 견적에 “문의 폼 포함”이라고 적혀 있어도 입력 항목 구성, 알림 연결, 실제 테스트의 담당이 모두 같은 뜻은 아닙니다.",
@@ -1090,7 +1101,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-04T06:59:56.827428+00:00",
+  "lastSuccess": "2026-12-04T15:50:24.566301+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
