@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224501025954",
+      "title": "시공 사례 페이지 만들기, 사진만 있는 현장에 설명 붙이는 법",
+      "summary": "현장 사진은 많은데 설명이 없어 시공 사례 페이지를 미루는 경우가 있습니다. 모르는 내용을 채워 넣기보다 사진에서 확인되는 것과 대표가 확인한 사실만으로 시작해도 됩니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501025954",
+      "publishedAt": "2026-12-05T09:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501025954.svg?v=486bb8592b53",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224501024592",
       "title": "랜딩페이지 제작, 광고 문구와 첫 화면을 이어주는 방법",
       "summary": "광고에서 “상가 인테리어 사례”를 말했는데 도착한 페이지가 회사 소개만 보여주면 방문자는 찾던 정보를 다시 찾아야 합니다. 제작사에 연결할 때 광고의 약속과 도착 화면을 함께 전달하세요.",
@@ -1101,7 +1112,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-04T15:50:24.566301+00:00",
+  "lastSuccess": "2026-12-05T03:52:49.841810+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
