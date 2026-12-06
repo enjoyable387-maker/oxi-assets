@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224501029285",
+      "title": "홈페이지 제작 후 첫 주, 마케터가 확인할 광고·링크·문의 동선",
+      "summary": "홈페이지가 새로 공개되면 마케터의 광고와 외부 채널이 여전히 옛 주소를 가리킬 수 있습니다. 첫 주에는 성과를 단정하기보다 연결이 정상인지 확인하는 편이 정확합니다.",
+      "url": "https://blog.naver.com/oxi_studio/224501029285",
+      "publishedAt": "2026-12-06T18:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501029285.svg?v=a0dbb0479379",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224501028645",
+      "title": "홈페이지 제작 납품 받을 때, 인테리어 대표가 확인할 인계 목록",
+      "summary": "홈페이지가 공개됐다고 인계가 끝난 것은 아닙니다. 대표가 나중에 직접 수정하거나 다른 담당자에게 맡길 수 있도록 계정과 작업 방법을 확인하세요.",
+      "url": "https://blog.naver.com/oxi_studio/224501028645",
+      "publishedAt": "2026-12-06T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501028645.svg?v=a00954799814",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224501028010",
       "title": "인테리어 홈페이지 오픈 전, 대표가 직접 눌러볼 7곳",
       "summary": "직접 만든 인테리어 홈페이지를 공개하기 전에는 제작 화면이 아니라 방문자 화면에서 확인해야 합니다. 휴대폰과 PC로 각각 열어 보세요.",
@@ -1145,7 +1167,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-06T02:27:33.961018+00:00",
+  "lastSuccess": "2026-12-06T10:47:17.244413+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
