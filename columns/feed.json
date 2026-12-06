@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224501028010",
+      "title": "인테리어 홈페이지 오픈 전, 대표가 직접 눌러볼 7곳",
+      "summary": "직접 만든 인테리어 홈페이지를 공개하기 전에는 제작 화면이 아니라 방문자 화면에서 확인해야 합니다. 휴대폰과 PC로 각각 열어 보세요.",
+      "url": "https://blog.naver.com/oxi_studio/224501028010",
+      "publishedAt": "2026-12-06T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224501028010.svg?v=6be18e4fb825",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224501027412",
       "title": "홈페이지 제작 연결, 마케터가 제작사에 전달할 자료 목록",
       "summary": "마케터가 고객과 제작사를 연결할 때 “홈페이지가 필요하다”는 말만 전하면 제작사는 범위를 다시 물어야 합니다. 고객이 확인한 사실과 마케터가 가진 자료를 분리해 전달하면 첫 미팅이 구체적이 됩니다.",
@@ -1134,7 +1145,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-05T13:11:49.778564+00:00",
+  "lastSuccess": "2026-12-06T02:27:33.961018+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
