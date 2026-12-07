@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "224507666081",
+      "title": "인테리어 홈페이지 신뢰 문구, 광고 문장과 증빙 자료 맞추기",
+      "summary": "마케터가 광고에서 쓰던 “전문 시공”, “풍부한 경험”을 홈페이지에 옮기려면 무엇으로 보여줄지 먼저 정해야 합니다. 형용사만 반복하면 방문자가 확인할 정보는 늘지 않습니다.",
+      "url": "https://blog.naver.com/oxi_studio/224507666081",
+      "publishedAt": "2026-12-07T23:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507666081.svg?v=d873ea953c48",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224507665940",
+      "title": "인테리어 홈페이지 제작 의뢰, 회사소개 자료를 어떻게 넘길까",
+      "summary": "제작사에 회사소개를 “멋있게 써주세요”라고 맡기기 전에 사실과 표현을 나눠 전달해야 합니다. 확인되지 않은 경력이나 수상 이력은 디자인으로 해결할 수 없습니다.",
+      "url": "https://blog.naver.com/oxi_studio/224507665940",
+      "publishedAt": "2026-12-07T22:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507665940.svg?v=c73ea357e36b",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224507665765",
+      "title": "인테리어 홈페이지 회사소개, 연혁보다 먼저 보여줄 3가지",
+      "summary": "인테리어 홈페이지를 직접 만들 때 회사소개를 연혁으로 시작하면 방문자는 지금 어떤 공사를 맡길 수 있는지 찾기 어렵습니다. 첫 화면에는 현재의 일을 먼저 적어보세요.",
+      "url": "https://blog.naver.com/oxi_studio/224507665765",
+      "publishedAt": "2026-12-07T21:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507665765.svg?v=7a3366520233",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224501029285",
       "title": "홈페이지 제작 후 첫 주, 마케터가 확인할 광고·링크·문의 동선",
       "summary": "홈페이지가 새로 공개되면 마케터의 광고와 외부 채널이 여전히 옛 주소를 가리킬 수 있습니다. 첫 주에는 성과를 단정하기보다 연결이 정상인지 확인하는 편이 정확합니다.",
@@ -1167,7 +1200,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-07T01:07:06.905696+00:00",
+  "lastSuccess": "2026-12-07T23:22:25.826104+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
