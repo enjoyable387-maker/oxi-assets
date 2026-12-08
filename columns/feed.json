@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224507635736",
+      "title": "인테리어 광고 키워드, 홈페이지 서비스 범위와 맞추는 표",
+      "summary": "“인테리어”라는 넓은 말 안에는 주거, 상가, 부분 시공 등 다른 요청이 섞입니다. 마케터가 제작사를 연결할 때 현재 광고 키워드와 실제 서비스 표를 함께 넘겨야 합니다.",
+      "url": "https://blog.naver.com/oxi_studio/224507635736",
+      "publishedAt": "2026-12-08T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507635736.svg?v=391206768a44",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224507634731",
       "title": "홈페이지 제작 견적, 서비스 상세 페이지 수를 정하는 기준",
       "summary": "홈페이지 제작 견적의 “서비스 페이지 3개”가 무엇을 뜻하는지 확인해 보셨나요? 단순 복제인지, 서로 다른 사진과 원고를 만드는 일인지에 따라 필요한 자료가 달라집니다.",
@@ -1222,7 +1233,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-08T08:30:44.014050+00:00",
+  "lastSuccess": "2026-12-08T20:47:53.966632+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
