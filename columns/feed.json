@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224507634731",
+      "title": "홈페이지 제작 견적, 서비스 상세 페이지 수를 정하는 기준",
+      "summary": "홈페이지 제작 견적의 “서비스 페이지 3개”가 무엇을 뜻하는지 확인해 보셨나요? 단순 복제인지, 서로 다른 사진과 원고를 만드는 일인지에 따라 필요한 자료가 달라집니다.",
+      "url": "https://blog.naver.com/oxi_studio/224507634731",
+      "publishedAt": "2026-12-08T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507634731.svg?v=d164f0a4ee55",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224507631386",
+      "title": "인테리어 홈페이지 서비스 페이지, 공사 가능 범위를 표로 쓰는 법",
+      "summary": "서비스 페이지에 “모든 인테리어 가능”이라고 쓰면 실제 상담에서 범위를 다시 설명해야 합니다. 직접 제작한다면 현재 받는 일을 세 칸으로 나눠 적어보세요.",
+      "url": "https://blog.naver.com/oxi_studio/224507631386",
+      "publishedAt": "2026-12-08T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507631386.svg?v=7217cfca67c4",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224507666081",
       "title": "인테리어 홈페이지 신뢰 문구, 광고 문장과 증빙 자료 맞추기",
       "summary": "마케터가 광고에서 쓰던 “전문 시공”, “풍부한 경험”을 홈페이지에 옮기려면 무엇으로 보여줄지 먼저 정해야 합니다. 형용사만 반복하면 방문자가 확인할 정보는 늘지 않습니다.",
@@ -1200,7 +1222,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-07T23:22:25.826104+00:00",
+  "lastSuccess": "2026-12-08T08:30:44.014050+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
