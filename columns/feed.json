@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224507636573",
+      "title": "인테리어 포트폴리오 제작, 시공 사진 보정 범위 합의하기",
+      "summary": "포트폴리오 제작을 맡길 때 “사진 보정 포함”이라는 말만으로는 결과를 예측하기 어렵습니다. 화면 배치와 사진 편집을 구분해 합의하세요.",
+      "url": "https://blog.naver.com/oxi_studio/224507636573",
+      "publishedAt": "2026-12-09T13:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507636573.svg?v=95b2841aa265",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224507636473",
+      "title": "인테리어 시공 사례 페이지, 협력업체 작업 범위 표기하기",
+      "summary": "한 현장에는 설계, 시공, 가구, 촬영 등 여러 팀이 참여할 수 있습니다. 포트폴리오를 직접 올릴 때 사진 전체를 우리 회사의 단독 작업처럼 보이게 쓰지 않도록 범위를 확인하세요.",
+      "url": "https://blog.naver.com/oxi_studio/224507636473",
+      "publishedAt": "2026-12-09T09:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507636473.svg?v=3a958d408894",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224507635736",
       "title": "인테리어 광고 키워드, 홈페이지 서비스 범위와 맞추는 표",
       "summary": "“인테리어”라는 넓은 말 안에는 주거, 상가, 부분 시공 등 다른 요청이 섞입니다. 마케터가 제작사를 연결할 때 현재 광고 키워드와 실제 서비스 표를 함께 넘겨야 합니다.",
@@ -1233,7 +1255,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-08T20:47:53.966632+00:00",
+  "lastSuccess": "2026-12-09T05:09:13.025104+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
