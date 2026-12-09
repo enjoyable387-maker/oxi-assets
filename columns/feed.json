@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224507636668",
+      "title": "시공 사례를 광고에 연결할 때, 현장별 출처를 확인하는 법",
+      "summary": "광고용 사례 사진을 받았다고 홈페이지 상세 페이지에도 같은 설명을 바로 쓸 수 있는 것은 아닙니다. 마케터는 현장별 출처와 공개 상태를 먼저 맞춰야 합니다.",
+      "url": "https://blog.naver.com/oxi_studio/224507636668",
+      "publishedAt": "2026-12-09T18:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507636668.svg?v=0abacd36cbcd",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224507636573",
       "title": "인테리어 포트폴리오 제작, 시공 사진 보정 범위 합의하기",
       "summary": "포트폴리오 제작을 맡길 때 “사진 보정 포함”이라는 말만으로는 결과를 예측하기 어렵습니다. 화면 배치와 사진 편집을 구분해 합의하세요.",
@@ -1255,7 +1266,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-09T05:09:13.025104+00:00",
+  "lastSuccess": "2026-12-09T19:04:22.092650+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
