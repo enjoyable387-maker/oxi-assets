@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224507637738",
+      "title": "홈페이지 제작 비용, 예약·채용·블로그 기능을 나눠 견적받기",
+      "summary": "홈페이지 견적을 비교할 때 메인과 서비스 페이지는 비슷해 보여도 예약, 채용, 블로그 운영 기능의 포함 여부가 다를 수 있습니다.",
+      "url": "https://blog.naver.com/oxi_studio/224507637738",
+      "publishedAt": "2026-12-10T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507637738.svg?v=fd7e31a31686",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224507637623",
+      "title": "인테리어 홈페이지 상담 안내, 견적 금액 대신 먼저 설명할 것",
+      "summary": "공사 금액을 온라인에서 하나로 정하기 어렵다면 금액표를 억지로 만들 필요는 없습니다. 대신 고객이 문의 뒤 어떤 순서로 답을 받는지 설명할 수 있습니다.",
+      "url": "https://blog.naver.com/oxi_studio/224507637623",
+      "publishedAt": "2026-12-10T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507637623.svg?v=174cc7ca744b",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224507636668",
       "title": "시공 사례를 광고에 연결할 때, 현장별 출처를 확인하는 법",
       "summary": "광고용 사례 사진을 받았다고 홈페이지 상세 페이지에도 같은 설명을 바로 쓸 수 있는 것은 아닙니다. 마케터는 현장별 출처와 공개 상태를 먼저 맞춰야 합니다.",
@@ -1266,7 +1288,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-09T19:04:22.092650+00:00",
+  "lastSuccess": "2026-12-10T08:13:48.126789+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
