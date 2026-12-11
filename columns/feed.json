@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224507639017",
+      "title": "랜딩페이지 문의 출처, 광고 클릭과 실제 상담을 구분해 기록하기",
+      "summary": "마케터가 홈페이지 성과를 설명할 때 클릭 수를 문의 수로 옮겨 적으면 보고가 틀어집니다. 각 단계에서 실제로 확인한 신호를 따로 남기세요.",
+      "url": "https://blog.naver.com/oxi_studio/224507639017",
+      "publishedAt": "2026-12-11T18:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507639017.svg?v=1245d3a832db",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224507638913",
+      "title": "홈페이지 제작 납품, 문의 기록과 알림 계정 인계받기",
+      "summary": "홈페이지가 공개된 뒤에도 문의 알림이 제작사의 테스트 메일로만 가면 운영을 시작하기 어렵습니다. 납품 때 실제 수신 계정과 기록 보관 방법을 함께 확인하세요.",
+      "url": "https://blog.naver.com/oxi_studio/224507638913",
+      "publishedAt": "2026-12-11T13:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224507638913.svg?v=0175c28ad956",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224507638795",
       "title": "인테리어 홈페이지 문의 완료 화면, 고객에게 무엇을 알려줄까",
       "summary": "문의 폼을 제출한 고객에게 “완료” 한 단어만 보이면 이후 절차를 알기 어렵습니다. 직접 만든 홈페이지라면 접수 결과 화면의 문장도 점검하세요.",
@@ -1310,7 +1332,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-11T01:39:26.728808+00:00",
+  "lastSuccess": "2026-12-11T17:12:13.897387+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
