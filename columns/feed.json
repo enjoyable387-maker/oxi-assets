@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "224515464432",
+      "title": "홈페이지 제작 브리프, 고객이 확정한 것과 희망하는 것을 분리하기",
+      "summary": "인테리어 고객의 홈페이지 제작을 연결할 때 상담에서 나온 말을 전부 확정 요구로 옮기면 오해가 생깁니다. 마케터의 브리프에는 확인된 사실, 고객의 희망, 아직 결정하지 않은 항목을 다른 칸에 적으세요. 대표 이미지는 AI 생성 설명용 그림입니다. 아래 웹 화면은 OXI 자체…",
+      "url": "https://blog.naver.com/oxi_studio/224515464432",
+      "publishedAt": "2026-12-14T22:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515464432.svg?v=20ac632cbd8e",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224515462994",
+      "title": "홈페이지 첫 화면 영상, 제작 의뢰 전에 자막과 대체 이미지 정하기",
+      "summary": "인테리어 홈페이지 첫 화면에 현장 영상을 쓰려면 파일만 전달해서는 부족합니다. 소리 없이 볼 때 읽히는지, 영상이 재생되지 않을 때 어떤 이미지가 남는지, 휴대폰 세로 화면에서 무엇이 잘리는지 먼저 결정하세요. 대표 이미지는 AI 생성 설명용 그림이며, 아래 웹 화면은 OXI…",
+      "url": "https://blog.naver.com/oxi_studio/224515462994",
+      "publishedAt": "2026-12-14T20:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515462994.svg?v=1ee1fd66e8f9",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224515431595",
+      "title": "건축사사무소 홈페이지 제작 사례 | 프로젝트와 연구를 구분한 이도 A&P",
+      "summary": "OXI studio가 제작한 이도 건축사무소(e.do A&P)의 홈페이지입니다. 실제 고객 프로젝트이며, 아래 이미지는 공개된 사이트 화면입니다. 프로젝트를 찾는 일과 개별 작업을 읽는 일을 서로 다른 화면으로 나눴습니다.",
+      "url": "https://blog.naver.com/oxi_studio/224515431595",
+      "publishedAt": "2026-12-14T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "인테리어",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515431595.svg?v=f5cf2729ab9d",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224507664600",
       "title": "인테리어 홈페이지 월간 보고, 숫자와 수정 제안을 구분하기",
       "summary": "마케터가 홈페이지 월간 보고를 만들 때 방문·클릭 숫자만으로 디자인의 좋고 나쁨을 결론 내리기 어렵습니다. 관측한 일과 바꿔볼 일을 나눠 적으세요.",
@@ -1398,7 +1431,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-14T04:58:53.288431+00:00",
+  "lastSuccess": "2026-12-14T22:17:43.794762+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
