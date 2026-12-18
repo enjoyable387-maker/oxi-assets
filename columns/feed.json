@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224515475998",
+      "title": "인테리어 홈페이지 FAQ, 예쁜 질문보다 실제 상담 질문을 고르세요",
+      "summary": "인테리어 홈페이지 FAQ를 만들 때 다른 업체의 질문을 복사하면 실제 상담에서 반복되는 막힘을 해결하지 못합니다. 최근 상담에서 대표가 여러 번 답한 질문을 모으고, 답변할 수 있는 범위만 공개하세요. 대표 이미지는 AI 생성 설명용 그림입니다. 아래 웹 화면은 OXI 자체…",
+      "url": "https://blog.naver.com/oxi_studio/224515475998",
+      "publishedAt": "2026-12-18T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515475998.svg?v=dca876514cc5",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224515472564",
       "title": "상업 인테리어 홈페이지 제작 콘셉트 | 평면에서 사진으로 이어지는 틀 스튜디오",
       "summary": "틀 스튜디오(TEUL)는 OXI studio가 카페·바·레스토랑 인테리어 회사를 가정해 만든 자체 기획 홈페이지입니다. 실제 고객사나 시공 사례가 아닙니다. 화면 속 공간 이미지는 콘셉트 표현을 위해 생성한 이미지입니다. 이 작업에서는 완공 사진을 나열하는 대신, 한 공간을…",
@@ -1541,7 +1552,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-17T13:41:45.235311+00:00",
+  "lastSuccess": "2026-12-18T01:43:20.903765+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
