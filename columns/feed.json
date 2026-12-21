@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224524899255",
+      "title": "인테리어 홈페이지 시공 사례 등록, 첫 5건에 꼭 적을 정보",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 시공 사례 등록은 사진을 많이 올리는 일보다 방문자가 자신의 공사와 닮은 현장을 찾게 하는 일에 가깝습니다. 처음 공개할 현장이 다섯 건이라면 각…",
+      "url": "https://blog.naver.com/oxi_studio/224524899255",
+      "publishedAt": "2026-12-21T15:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524899255.svg?v=c8951e0f068e",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224515488103",
       "title": "가구 브랜드 홈페이지 제작 콘셉트 | 공간에서 제품으로 이어지는 LONNE",
       "summary": "LONNE은 OXI studio가 직접 기획한 가상 가구 브랜드 홈페이지입니다. 실제 고객사나 판매 중인 브랜드가 아닙니다. 공간·제품 이미지는 콘셉트를 보여주기 위해 생성했고, 화면 속 제품명·가격·치수는 시안 정보입니다. 실제 주문은 할 수 없습니다. 사진 설명:…",
@@ -1640,7 +1651,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-21T01:20:13.939132+00:00",
+  "lastSuccess": "2026-12-21T07:24:25.402587+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
