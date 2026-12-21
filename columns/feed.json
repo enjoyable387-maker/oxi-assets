@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224524910699",
+      "title": "주얼리 브랜드 홈페이지, 광고 유입 뒤 예약 상담까지 필요한 정보",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 주얼리 브랜드 홈페이지로 광고 유입을 보낼 때 목적지는 ‘예쁜 첫 화면’보다 광고에서 약속한 상품이나 상담을 바로 확인할 수 있는 화면이어야 합니다. 웨딩링 상담…",
+      "url": "https://blog.naver.com/oxi_studio/224524910699",
+      "publishedAt": "2026-12-21T20:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524910699.svg?v=4bd19c2d0b2d",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224524907329",
+      "title": "인테리어 홈페이지 제작 견적, 포트폴리오 등록 범위 확인법",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 제작 견적을 비교할 때는 페이지 수 옆에 ‘처음 몇 건의 시공 사례를 누가 등록하는가’를 적어 보세요. 같은 사례 목록과 상세 양식을 만들더라도…",
+      "url": "https://blog.naver.com/oxi_studio/224524907329",
+      "publishedAt": "2026-12-21T17:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524907329.svg?v=2a9b0fd9c591",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524899255",
       "title": "인테리어 홈페이지 시공 사례 등록, 첫 5건에 꼭 적을 정보",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 시공 사례 등록은 사진을 많이 올리는 일보다 방문자가 자신의 공사와 닮은 현장을 찾게 하는 일에 가깝습니다. 처음 공개할 현장이 다섯 건이라면 각…",
@@ -1651,7 +1673,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-21T07:24:25.402587+00:00",
+  "lastSuccess": "2026-12-21T17:07:52.581719+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
