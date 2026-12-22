@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224524916823",
+      "title": "인테리어 홈페이지 리뉴얼, 기존 검색 주소를 지키는 방법",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 리뉴얼에서 기존 검색 주소를 지키려면 디자인 착수 전에 현재 페이지 URL을 목록으로 만들고 새 주소와 연결 계획을 정해야 합니다. 화면은…",
+      "url": "https://blog.naver.com/oxi_studio/224524916823",
+      "publishedAt": "2026-12-22T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524916823.svg?v=598035621b27",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224524913807",
+      "title": "주얼리 쇼핑몰 상품 상세, 반지 사진 옆에 필요한 사양",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 주얼리 쇼핑몰 상품 상세를 직접 만들 때 반지 사진 다음에는 실제 선택을 바꾸는 사양을 놓으세요. 소재, 표면 마감, 사이즈 선택 방식, 제작·배송 조건을 각각…",
+      "url": "https://blog.naver.com/oxi_studio/224524913807",
+      "publishedAt": "2026-12-22T09:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524913807.svg?v=23836e24b184",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524910699",
       "title": "주얼리 브랜드 홈페이지, 광고 유입 뒤 예약 상담까지 필요한 정보",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 주얼리 브랜드 홈페이지로 광고 유입을 보낼 때 목적지는 ‘예쁜 첫 화면’보다 광고에서 약속한 상품이나 상담을 바로 확인할 수 있는 화면이어야 합니다. 웨딩링 상담…",
@@ -1673,7 +1695,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-21T17:07:52.581719+00:00",
+  "lastSuccess": "2026-12-22T04:21:42.417450+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
