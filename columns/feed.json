@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224524918341",
+      "title": "인테리어 광고 랜딩 상담 양식, 첫 문의에 필요한 항목",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 광고 랜딩 상담 양식은 처음부터 모든 시공 조건을 받아야 완성되는 것이 아닙니다. 연락 가능한 수단, 공간 유형, 현장 위치의 대략적인 범위, 원하는 작업…",
+      "url": "https://blog.naver.com/oxi_studio/224524918341",
+      "publishedAt": "2026-12-23T18:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524918341.svg?v=86b7d412e41a",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224524918114",
+      "title": "주얼리 홈페이지 제작 의뢰, 촬영과 웹 작업을 나누는 질문",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 주얼리 홈페이지 제작 의뢰를 할 때 ‘이미지 작업 포함’이라는 문구만으로 제품 촬영까지 맡긴다고 이해하면 안 됩니다. 촬영 기획, 촬영, 색 보정, 배경 제거, 웹용…",
+      "url": "https://blog.naver.com/oxi_studio/224524918114",
+      "publishedAt": "2026-12-23T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524918114.svg?v=df0a43348744",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524917851",
       "title": "인테리어 홈페이지 모바일 시공 사례, 사진 자르기 기준",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 모바일 시공 사례에서 사진을 자를 때는 피사체의 가운데가 아니라 설명하려는 공간 관계를 남겨야 합니다. 거실과 주방의 연결을 보여주는 사진에서…",
@@ -1728,7 +1750,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-23T03:25:52.395162+00:00",
+  "lastSuccess": "2026-12-23T10:46:28.125811+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
