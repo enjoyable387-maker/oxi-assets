@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224515664853",
+      "title": "아파트 리모델링 홈페이지 제작 사례 | 가담 스튜디오가 사례를 평수로 나눈 이유",
+      "summary": "OXI studio가 만든 인테리어 홈페이지 「가담 스튜디오」입니다. 구축 아파트 리모델링 업체를 가정한 자체 기획 콘셉트입니다. 화면 속 업체와 수치, 후기와 시공 사례는 시연용이며, 시공 사진은 AI로 제작했습니다.",
+      "url": "https://blog.naver.com/oxi_studio/224515664853",
+      "publishedAt": "2026-12-24T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "인테리어",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515664853.svg?v=c514c993065c",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224524919024",
+      "title": "인테리어 홈페이지 제작 업체 선정, 실제 작업과 콘셉트 구분",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 제작 업체를 고를 때 포트폴리오의 화면만 보고 실제 납품 경험이라고 판단하지 마세요. 실제 고객 작업, 협업 작업, 자체 기획 웹사이트의 제작…",
+      "url": "https://blog.naver.com/oxi_studio/224524919024",
+      "publishedAt": "2026-12-24T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524919024.svg?v=f41ab4c46a2c",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524918791",
       "title": "가구 홈페이지 제작, 크기 옵션과 소재를 보여주는 화면",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 가구 홈페이지 제작에서 제품 상세의 중심은 멋진 사진과 정확한 선택 정보가 함께 보이는 구조입니다. 크기, 소재, 색, 마감, 주문 방식 중 실제로 선택할 수 있는…",
@@ -1761,7 +1783,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-24T02:43:37.018413+00:00",
+  "lastSuccess": "2026-12-24T09:29:25.245000+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
