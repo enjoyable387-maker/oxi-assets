@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224524919265",
+      "title": "인테리어 네이버 플레이스, 시공 사례 페이지로 연결하는 법",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 네이버 플레이스에서 홈페이지로 들어온 사람이 궁금한 것은 보통 업체의 위치만이 아닙니다. 내 공간과 비슷한 작업을 맡길 수 있는지 확인하려면 시공 사례로…",
+      "url": "https://blog.naver.com/oxi_studio/224524919265",
+      "publishedAt": "2026-12-24T20:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524919265.svg?v=5d945c2d918f",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224515664853",
       "title": "아파트 리모델링 홈페이지 제작 사례 | 가담 스튜디오가 사례를 평수로 나눈 이유",
       "summary": "OXI studio가 만든 인테리어 홈페이지 「가담 스튜디오」입니다. 구축 아파트 리모델링 업체를 가정한 자체 기획 콘셉트입니다. 화면 속 업체와 수치, 후기와 시공 사례는 시연용이며, 시공 사진은 AI로 제작했습니다.",
@@ -1783,7 +1794,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-24T09:29:25.245000+00:00",
+  "lastSuccess": "2026-12-24T16:47:15.965063+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
