@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224524918791",
+      "title": "가구 홈페이지 제작, 크기 옵션과 소재를 보여주는 화면",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 가구 홈페이지 제작에서 제품 상세의 중심은 멋진 사진과 정확한 선택 정보가 함께 보이는 구조입니다. 크기, 소재, 색, 마감, 주문 방식 중 실제로 선택할 수 있는…",
+      "url": "https://blog.naver.com/oxi_studio/224524918791",
+      "publishedAt": "2026-12-24T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524918791.svg?v=78b2c9fe7383",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524918341",
       "title": "인테리어 광고 랜딩 상담 양식, 첫 문의에 필요한 항목",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 광고 랜딩 상담 양식은 처음부터 모든 시공 조건을 받아야 완성되는 것이 아닙니다. 연락 가능한 수단, 공간 유형, 현장 위치의 대략적인 범위, 원하는 작업…",
@@ -1750,7 +1761,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-23T10:46:28.125811+00:00",
+  "lastSuccess": "2026-12-24T02:43:37.018413+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
