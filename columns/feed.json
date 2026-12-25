@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224530701029",
+      "title": "홈페이지 제작 과정, 의뢰부터 공개 전 검수까지 실제 화면으로 보기",
+      "summary": "OXI studio의 기존 블로그 캐릭터와 색을 사용해 만든 설명용 표지입니다. 고객 사이트 화면이나 검색 성과 자료가 아닙니다. 홈페이지 제작을 처음 의뢰한다면 디자인 시안부터 고르기 쉽습니다. 하지만 먼저 정할 것은 방문자가 어떤 질문을 안고 들어와, 어느 화면에서 답을…",
+      "url": "https://blog.naver.com/oxi_studio/224530701029",
+      "publishedAt": "2026-12-25T19:36:07+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224530701029.svg?v=1d088c34492c",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224524920225",
+      "title": "웨딩링 홈페이지 문의, 상품 탐색에서 상담으로 넘어가는 길",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 웨딩링 홈페이지 문의는 버튼 하나를 크게 만든다고 자연스럽게 생기는 일이 아닙니다. 방문자가 디자인을 고르고, 실제 선택 가능한 사양과 상담 방식이 보인 뒤, 질문할…",
+      "url": "https://blog.naver.com/oxi_studio/224524920225",
+      "publishedAt": "2026-12-25T18:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524920225.svg?v=125a0c574ab4",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524920007",
       "title": "펜션 홈페이지 제작, 예약 서비스와 별도 사이트의 역할",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 펜션 홈페이지 제작을 의뢰하기 전에는 이미 쓰는 예약 서비스가 해결하는 일과 별도 사이트에서 필요한 일을 구분하세요. 기존 예약 화면에서 객실 사진과 날짜, 가격…",
@@ -1816,7 +1838,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-25T08:52:59.101865+00:00",
+  "lastSuccess": "2026-12-25T16:27:14.637604+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
