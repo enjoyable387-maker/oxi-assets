@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224524919810",
+      "title": "건축사사무소 홈페이지 프로젝트 분류, 방문자가 고를 기준",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 건축사사무소 홈페이지 프로젝트 분류는 사무소 내부의 폴더 이름보다 방문자가 작업을 고르는 기준에서 시작하세요. 건물 용도, 작업 성격, 지역, 완공 여부 중 실제…",
+      "url": "https://blog.naver.com/oxi_studio/224524919810",
+      "publishedAt": "2026-12-25T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524919810.svg?v=b6e4d77999c6",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524919265",
       "title": "인테리어 네이버 플레이스, 시공 사례 페이지로 연결하는 법",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 네이버 플레이스에서 홈페이지로 들어온 사람이 궁금한 것은 보통 업체의 위치만이 아닙니다. 내 공간과 비슷한 작업을 맡길 수 있는지 확인하려면 시공 사례로…",
@@ -1794,7 +1805,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-24T16:47:15.965063+00:00",
+  "lastSuccess": "2026-12-25T01:55:29.749030+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
