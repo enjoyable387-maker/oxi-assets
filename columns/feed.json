@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224524921048",
+      "title": "인테리어 블로그에서 홈페이지로, 사례 글 끝에 둘 링크",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 블로그에서 홈페이지로 연결할 때 사례 글의 끝에는 그 글과 가장 가까운 목적지 하나를 두세요. 한 현장의 설계 과정을 다룬 글이라면 해당 사례 상세가…",
+      "url": "https://blog.naver.com/oxi_studio/224524921048",
+      "publishedAt": "2026-12-26T20:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524921048.svg?v=8f7c77e40da9",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224515665885",
+      "title": "단독주택 건축사무소 홈페이지 제작 사례 | 담터의 첫 상담을 대지 검토로 잡은 이유",
+      "summary": "담터는 땅을 마련한 건축주와 처음 만나는 단독주택 건축사무소를 가정해, OXI studio가 아임웹으로 만든 3페이지 홈페이지입니다. 화면의 프로젝트는 사이트 구성을 보여주는 시연용 설정입니다.",
+      "url": "https://blog.naver.com/oxi_studio/224515665885",
+      "publishedAt": "2026-12-26T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "인테리어",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515665885.svg?v=d002040e9609",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524920824",
       "title": "가구 브랜드 홈페이지 제작 견적, 제품 수와 상세 양식 수 구분",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 가구 브랜드 홈페이지 제작 견적은 제품 수와 상세 화면 양식 수를 따로 적어야 비교할 수 있습니다. 소파 20개를 같은 형식으로 등록하는 일과 소파·테이블·조명을…",
@@ -1871,7 +1893,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-26T07:47:43.080637+00:00",
+  "lastSuccess": "2026-12-26T14:28:26.602662+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
