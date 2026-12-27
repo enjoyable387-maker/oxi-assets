@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224524921539",
+      "title": "인테리어 홈페이지 사진 용량, 화질을 보며 내보내는 순서",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 사진 용량은 특정 숫자 하나로 맞추기보다 표시할 크기와 사진의 역할에 맞춰 내보내고 실제 화면에서 확인하세요. 전경 사진은 벽과 가구의 질감이…",
+      "url": "https://blog.naver.com/oxi_studio/224524921539",
+      "publishedAt": "2026-12-27T09:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524921539.svg?v=be71f7312ab0",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524921048",
       "title": "인테리어 블로그에서 홈페이지로, 사례 글 끝에 둘 링크",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 블로그에서 홈페이지로 연결할 때 사례 글의 끝에는 그 글과 가장 가까운 목적지 하나를 두세요. 한 현장의 설계 과정을 다룬 글이라면 해당 사례 상세가…",
@@ -1893,7 +1904,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-26T14:28:26.602662+00:00",
+  "lastSuccess": "2026-12-27T01:58:23.587659+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
