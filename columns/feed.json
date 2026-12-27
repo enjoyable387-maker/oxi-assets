@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224524921805",
+      "title": "인테리어 홈페이지 제작 납품, 계정 권한과 원본 인계 확인",
+      "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 제작 납품에서 대표가 확인할 것은 공개된 화면만이 아닙니다. 도메인과 제작 플랫폼의 명의, 관리자 권한, 사진·로고 원본, 새 사례를 추가하는…",
+      "url": "https://blog.naver.com/oxi_studio/224524921805",
+      "publishedAt": "2026-12-27T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224524921805.svg?v=8f1154171bc4",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224530710276",
+      "title": "홈페이지 제작 사례로 보는 첫 화면 다음의 설계 | Hwaen·OMENSMITH",
+      "summary": "OXI studio 캐릭터와 기존 색으로 만든 설명용 표지입니다. 아래 실제 고객 사이트의 화면이나 성과 자료는 아닙니다. 홈페이지 제작 사례를 볼 때 첫 화면이 멋진지만 보면 실제로 필요한 정보를 놓치기 쉽습니다. 방문자가 첫 장면 다음에 무엇을 읽고, 어디서 제품을…",
+      "url": "https://blog.naver.com/oxi_studio/224530710276",
+      "publishedAt": "2026-12-27T11:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224530710276.svg?v=7eb30d5d6e04",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524921539",
       "title": "인테리어 홈페이지 사진 용량, 화질을 보며 내보내는 순서",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 사진 용량은 특정 숫자 하나로 맞추기보다 표시할 크기와 사진의 역할에 맞춰 내보내고 실제 화면에서 확인하세요. 전경 사진은 벽과 가구의 질감이…",
@@ -1904,7 +1926,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-27T01:58:23.587659+00:00",
+  "lastSuccess": "2026-12-27T08:38:36.543239+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
