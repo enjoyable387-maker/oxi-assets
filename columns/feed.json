@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "224531300431",
+      "title": "홈페이지 제작 비용, 사진 촬영과 원고 작성이 포함되는지 먼저 확인하기",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 비용을 비교할 때 “5페이지 제작”이라는 같은 문구만 보면 견적이 비슷해 보입니다. 하지만 한 업체는 고객이 완성된 사진과 글을 보내는…",
+      "url": "https://blog.naver.com/oxi_studio/224531300431",
+      "publishedAt": "2026-12-28T13:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531300431.svg?v=73349ac67548",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224531298822",
+      "title": "홈페이지 제작 업체 상담, 참고 사이트를 디자인·기능·콘텐츠로 나눠 전달하기",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 업체 상담에서 “이 사이트처럼 해주세요”라는 주소 하나를 보내면 제작사는 무엇을 좋아하는지 알아맞혀야 합니다. 같은 사이트를 보고도 사진이…",
+      "url": "https://blog.naver.com/oxi_studio/224531298822",
+      "publishedAt": "2026-12-28T11:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531298822.svg?v=9d729a772857",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224531292550",
+      "title": "인테리어 포트폴리오 홈페이지 제작, 첫 화면에 둘 시공 사례 고르기",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 인테리어 포트폴리오 홈페이지 제작을 앞두고 사진을 모으면 가장 화려한 현장을 첫 화면에 놓고 싶어집니다. 그러나 대표 사진은 사진대회 출품작이 아니라…",
+      "url": "https://blog.naver.com/oxi_studio/224531292550",
+      "publishedAt": "2026-12-28T09:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531292550.svg?v=d92d31e8aec2",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224524922035",
       "title": "인테리어 홈페이지 문의 전환 측정, 클릭과 접수를 나누는 법",
       "summary": "OXI studio가 이 글을 위해 직접 제작한 설명용 표지. 실제 고객 작업 화면이나 성과 자료가 아닙니다. 인테리어 홈페이지 문의 전환을 측정할 때 버튼 클릭을 문의 완료로 부르지 마세요. 방문자가 문의 화면에 도착한 것, 양식을 제출한 것, 담당자가 실제로 접수한 것…",
@@ -1937,7 +1970,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-27T15:43:31.700697+00:00",
+  "lastSuccess": "2026-12-28T05:58:18.487446+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
