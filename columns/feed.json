@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224515667530",
+      "title": "상업 인테리어 홈페이지 제작 사례 | 점등은 매장 오픈 일정까지 보여줍니다",
+      "summary": "점등은 카페, 식당, 바, 쇼룸을 설계하는 팀을 가정해 OXI studio가 만든 상업 인테리어 홈페이지입니다. 시공 사례를 둘러보면서 개점까지 무엇을 준비해야 하는지도 살펴볼 수 있게 4페이지로 구성했습니다. 화면의 시공 사례와 견적은 자체 기획 예시입니다.",
+      "url": "https://blog.naver.com/oxi_studio/224515667530",
+      "publishedAt": "2026-12-28T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "인테리어",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515667530.svg?v=61d8c0e79a2b",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224531300431",
       "title": "홈페이지 제작 비용, 사진 촬영과 원고 작성이 포함되는지 먼저 확인하기",
       "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 비용을 비교할 때 “5페이지 제작”이라는 같은 문구만 보면 견적이 비슷해 보입니다. 하지만 한 업체는 고객이 완성된 사진과 글을 보내는…",
@@ -1970,7 +1981,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-28T05:58:18.487446+00:00",
+  "lastSuccess": "2026-12-28T16:16:57.069524+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
