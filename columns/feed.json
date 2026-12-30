@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224515669771",
+      "title": "아파트 리모델링 홈페이지 제작 사례 | 한결에서 견적과 정산을 보여주는 방법",
+      "summary": "",
+      "url": "https://blog.naver.com/oxi_studio/224515669771",
+      "publishedAt": "2026-12-30T18:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "인테리어",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224515669771.svg?v=c8dd29b36837",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224531305687",
+      "title": "가구 브랜드 홈페이지 제작, 온라인 구매와 견적 상담을 나누는 기준",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 가구 브랜드 홈페이지 제작을 시작하면 모든 제품에 구매 버튼을 붙일지 고민하게 됩니다. 규격과 가격이 확정된 소품, 옵션을 고를 수 있는 테이블, 공간…",
+      "url": "https://blog.naver.com/oxi_studio/224531305687",
+      "publishedAt": "2026-12-30T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531305687.svg?v=2ca105c3fe2a",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224531305106",
       "title": "건축사사무소 홈페이지 제작, 설계 업무와 프로젝트를 어떻게 연결할까",
       "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 건축사사무소 홈페이지 제작 상담에서 프로젝트 사진만 충분하면 설명이 끝난다고 생각하기 쉽습니다. 그러나 방문자는 사진을 보고도 이 사무소에 어떤 규모와…",
@@ -2047,7 +2069,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-30T02:46:19.829567+00:00",
+  "lastSuccess": "2026-12-30T09:56:55.725313+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
