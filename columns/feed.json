@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224531305106",
+      "title": "건축사사무소 홈페이지 제작, 설계 업무와 프로젝트를 어떻게 연결할까",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 건축사사무소 홈페이지 제작 상담에서 프로젝트 사진만 충분하면 설명이 끝난다고 생각하기 쉽습니다. 그러나 방문자는 사진을 보고도 이 사무소에 어떤 규모와…",
+      "url": "https://blog.naver.com/oxi_studio/224531305106",
+      "publishedAt": "2026-12-30T11:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531305106.svg?v=9d0fff60ac11",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224531304562",
+      "title": "홈페이지 리뉴얼 비용, 부분 수정과 전면 제작을 가르는 기준",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 리뉴얼 비용을 알아볼 때 현재 사이트가 낡아 보인다는 이유만으로 전면 제작을 선택할 필요는 없습니다. 반대로 첫 화면만 새로 꾸미면 해결될 줄…",
+      "url": "https://blog.naver.com/oxi_studio/224531304562",
+      "publishedAt": "2026-12-30T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531304562.svg?v=89e043f2fc7c",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224531304066",
       "title": "홈페이지 제작 업체 비교, 담당자와 검수·수정 응답까지 확인하기",
       "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 업체를 비교할 때 포트폴리오 사진과 금액만 보면 실제 협업 과정은 보이지 않습니다. 같은 화면을 만들더라도 누가 요구를 정리하고, 누가…",
@@ -2025,7 +2047,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-29T15:59:03.512341+00:00",
+  "lastSuccess": "2026-12-30T02:46:19.829567+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
