@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224531306849",
+      "title": "홈페이지 제작 업체 선택, 템플릿 수정과 맞춤 디자인 중 무엇이 맞을까",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 업체를 찾으면 템플릿 사용과 맞춤 디자인이라는 표현이 자주 보입니다. 두 방식의 차이를 화면이 예쁜지로만 판단하면 필요한 작업을 놓치기…",
+      "url": "https://blog.naver.com/oxi_studio/224531306849",
+      "publishedAt": "2026-12-31T11:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531306849.svg?v=bdcf8c25da93",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224531306323",
+      "title": "펜션 홈페이지 제작 비용, 객실 상세와 예약 연결 범위를 나눠 보기",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 펜션 홈페이지 제작 비용은 객실 수만으로 정해지지 않습니다. 객실을 사진과 안내로 소개하는 사이트인지, 외부 예약 서비스로 연결하는지, 사이트 안에서…",
+      "url": "https://blog.naver.com/oxi_studio/224531306323",
+      "publishedAt": "2026-12-31T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531306323.svg?v=8d5be96c611c",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224515669771",
       "title": "아파트 리모델링 홈페이지 제작 사례 | 한결에서 견적과 정산을 보여주는 방법",
       "summary": "",
@@ -2069,7 +2091,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-30T09:56:55.725313+00:00",
+  "lastSuccess": "2026-12-31T03:36:16.937527+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
