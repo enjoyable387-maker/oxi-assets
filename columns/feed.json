@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224531309385",
+      "title": "교육 홈페이지 제작, 강의 소개와 신청·결제를 견적에서 나누기",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 교육 홈페이지 제작을 의뢰할 때 강의를 소개한다는 말에는 여러 의미가 있습니다. 프로그램의 가치와 일정만 안내할 수도 있고, 신청서를 받고 결제까지…",
+      "url": "https://blog.naver.com/oxi_studio/224531309385",
+      "publishedAt": "2027-01-01T13:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531309385.svg?v=a7f32564bc0d",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224531308892",
+      "title": "홈페이지 제작 도메인·호스팅 비용, 누가 결제하고 관리할까",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 견적을 받고 나서 도메인과 호스팅이 별도라는 사실을 알게 되면 실제 운영비를 다시 계산해야 합니다. 비용보다 더 중요한 문제는 계정이 누구…",
+      "url": "https://blog.naver.com/oxi_studio/224531308892",
+      "publishedAt": "2027-01-01T11:00:00+09:00",
+      "category": "운영·관리",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531308892.svg?v=7e9af25c8c09",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224531308354",
       "title": "홈페이지 제작 플랫폼 비교, 아임웹·워드프레스·맞춤개발 전에 정할 것",
       "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 플랫폼을 비교하면 기능 목록과 가격표가 먼저 눈에 들어옵니다. 하지만 같은 업체라도 문의형 회사 소개와 회원별 데이터 처리가 필요한…",
@@ -2124,7 +2146,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2027-01-01T00:15:45.169611+00:00",
+  "lastSuccess": "2027-01-01T07:10:50.088440+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
