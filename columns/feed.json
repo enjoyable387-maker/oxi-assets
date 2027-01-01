@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "224531308354",
+      "title": "홈페이지 제작 플랫폼 비교, 아임웹·워드프레스·맞춤개발 전에 정할 것",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 플랫폼을 비교하면 기능 목록과 가격표가 먼저 눈에 들어옵니다. 하지만 같은 업체라도 문의형 회사 소개와 회원별 데이터 처리가 필요한…",
+      "url": "https://blog.naver.com/oxi_studio/224531308354",
+      "publishedAt": "2027-01-01T09:00:00+09:00",
+      "category": "제작 전 알아두기",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531308354.svg?v=84e2d2932dfa",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224531307895",
       "title": "랜딩페이지 제작 비용, 한 화면 견적에 문의 연결과 측정이 포함될까",
       "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 랜딩페이지 제작 비용을 알아볼 때 길게 스크롤하는 한 페이지라서 회사 홈페이지보다 간단할 것이라고 생각할 수 있습니다. 그러나 광고에서 들어온 사람이…",
@@ -2113,7 +2124,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2026-12-31T11:31:41.919392+00:00",
+  "lastSuccess": "2027-01-01T00:15:45.169611+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
