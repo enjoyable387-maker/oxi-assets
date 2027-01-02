@@ -1,6 +1,28 @@
 {
   "posts": [
     {
+      "id": "224531313308",
+      "title": "홈페이지 제작 계약서, 사진·원본 파일·사용 권한을 어떻게 적을까",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 홈페이지 제작 계약서를 볼 때 화면 수와 납기만 확인하면 공개 후 자료를 어디까지 쓸 수 있는지 놓칠 수 있습니다. 고객이 제공한 사진, 제작사가 만든…",
+      "url": "https://blog.naver.com/oxi_studio/224531313308",
+      "publishedAt": "2027-01-02T18:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531313308.svg?v=67b4d3ca4b43",
+      "coverRatio": "2:1"
+    },
+    {
+      "id": "224531312787",
+      "title": "제조업 홈페이지 제작, 제품 사양표와 B2B 견적 문의를 분리하기",
+      "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 제조업 홈페이지 제작은 제품 사진을 나열하는 일로 끝나지 않습니다. 구매 담당자는 규격과 적용 조건을 확인하고, 문의 담당자는 견적을 내기 위해 필요한…",
+      "url": "https://blog.naver.com/oxi_studio/224531312787",
+      "publishedAt": "2027-01-02T13:00:00+09:00",
+      "category": "홈페이지 설계",
+      "sourceCategory": "홈페이지 제작",
+      "image": "https://raw.githubusercontent.com/enjoyable387-maker/oxi-assets/main/columns/covers/224531312787.svg?v=4d6fd507a64f",
+      "coverRatio": "2:1"
+    },
+    {
       "id": "224531312241",
       "title": "인테리어 홈페이지 제작, 대표가 직접 수정할 항목을 계약 전에 정하기",
       "summary": "이 이미지는 OXI studio 캐릭터로 만든 주제별 설명 표지입니다. 특정 고객의 성과나 제작 견적을 증명하지 않습니다. 인테리어 홈페이지를 제작할 때 공개 후 모든 수정을 업체에 맡길지 대표가 직접 할지 미리 정해야 합니다. 시공 사례 한 건을 추가할 때마다 제작사를 찾는…",
@@ -2179,7 +2201,7 @@
       "coverRatio": "2:1"
     }
   ],
-  "lastSuccess": "2027-01-02T02:39:31.595913+00:00",
+  "lastSuccess": "2027-01-02T09:38:33.718164+00:00",
   "sourceCount": 50,
   "status": "live",
   "refreshSeconds": 900
